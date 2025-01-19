@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.30)
+project(learn C)
+
+set(CMAKE_C_STANDARD 11)
+
+add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
+        "TheCProgrammingLanguage/Chapter 1/temperature.c"
+        "TheCProgrammingLanguage/Chapter 1/io.c"
+        "TheCProgrammingLanguage/Chapter 1/power.c"
+        "TheCProgrammingLanguage/Chapter 1/longestline.c")

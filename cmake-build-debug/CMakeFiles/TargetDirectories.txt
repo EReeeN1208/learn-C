@@ -1,0 +1,3 @@
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/learn.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/rebuild_cache.dir
