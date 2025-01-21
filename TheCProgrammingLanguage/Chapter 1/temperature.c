@@ -8,7 +8,7 @@
 #define UPPER 300
 #define STEP 20
 
-main()  {
+int main()  {
     /*float fahr, celsius;
     int lower, upper, step;
 

@@ -13,8 +13,9 @@ void counter();
 void max_line();
 
 
-main() {
+int main() {
     max_line();
+    return 0;
 }
 
 void max_line() {
