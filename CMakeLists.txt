@@ -7,4 +7,7 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 1/temperature.c"
         "TheCProgrammingLanguage/Chapter 1/io.c"
         "TheCProgrammingLanguage/Chapter 1/power.c"
-        "TheCProgrammingLanguage/Chapter 1/longestline.c")
+        "TheCProgrammingLanguage/Chapter 1/longestline.c"
+        "TheCProgrammingLanguage/Chapter 2/determine.c"
+        "TheCProgrammingLanguage/Chapter 2/upper.c"
+        "TheCProgrammingLanguage/Chapter 2/htoi.c")
