@@ -97,6 +97,24 @@ build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/htoi.c.obj: C_COMPI
   OBJECT_DIR = CMakeFiles\learn.dir
   OBJECT_FILE_DIR = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2
 
+build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/any.c.obj: C_COMPILER__learn_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/TheCProgrammingLanguage/Chapter$ 2/any.c || cmake_object_order_depends_target_learn
+  DEP_FILE = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2\any.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\learn.dir
+  OBJECT_FILE_DIR = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2
+
+build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/bitcount.c.obj: C_COMPILER__learn_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/TheCProgrammingLanguage/Chapter$ 2/bitcount.c || cmake_object_order_depends_target_learn
+  DEP_FILE = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2\bitcount.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\learn.dir
+  OBJECT_FILE_DIR = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2
+
+build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/invert.c.obj: C_COMPILER__learn_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/TheCProgrammingLanguage/Chapter$ 2/invert.c || cmake_object_order_depends_target_learn
+  DEP_FILE = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2\invert.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\learn.dir
+  OBJECT_FILE_DIR = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_2
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target learn
@@ -105,7 +123,7 @@ build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/htoi.c.obj: C_COMPI
 #############################################
 # Link the executable learn.exe
 
-build learn.exe: C_EXECUTABLE_LINKER__learn_Debug CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/main.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/temperature.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/io.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/power.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/longestline.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/determine.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/upper.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/htoi.c.obj
+build learn.exe: C_EXECUTABLE_LINKER__learn_Debug CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/main.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/temperature.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/io.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/power.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/longestline.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/determine.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/upper.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/htoi.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/any.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/bitcount.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/invert.c.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\learn.dir

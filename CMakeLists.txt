@@ -10,4 +10,7 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 1/longestline.c"
         "TheCProgrammingLanguage/Chapter 2/determine.c"
         "TheCProgrammingLanguage/Chapter 2/upper.c"
-        "TheCProgrammingLanguage/Chapter 2/htoi.c")
+        "TheCProgrammingLanguage/Chapter 2/htoi.c"
+        "TheCProgrammingLanguage/Chapter 2/any.c"
+        "TheCProgrammingLanguage/Chapter 2/bitcount.c"
+        "TheCProgrammingLanguage/Chapter 2/invert.c")

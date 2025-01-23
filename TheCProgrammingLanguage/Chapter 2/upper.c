@@ -10,6 +10,8 @@ void take_input(char s[]);
 
 void upper(char i[], char o[]);
 
+void upper_succinct(char i[], char o[]);
+
 int main() {
 
     char i[MAX_LEN], o[MAX_LEN];
@@ -31,6 +33,13 @@ void upper(char i[], char o[]) {
             o[n] = i[n];
         }
         putchar(o[n]);
+    }
+}
+
+void upper_succinct(char i[], char o[]) {
+
+    for (int n = 0; n < MAX_LEN-1 && i[n] != '\0'; n++) {
+        'a' <= i[n] && i[n] <= 'z' ? o[n] = i[n]+('A' - 'a') : o[n] = i[n];
     }
 }
 
