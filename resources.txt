@@ -9,3 +9,7 @@ file:///C:/Users/erenk/Downloads/[Kernighan-Ritchie]The_C_Programming_Language.p
 
 C programming: A modern approach
 file:///C:/Users/erenk/Downloads/c-programming-a-modern-approach-2nbsped-0393979504-9780393979503_compress.pdf
+
+
+Extra:
+file:///C:/Users/erenk/Downloads/the-pragmatic-programmer.pdf

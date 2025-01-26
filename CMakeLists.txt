@@ -13,4 +13,6 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 2/htoi.c"
         "TheCProgrammingLanguage/Chapter 2/any.c"
         "TheCProgrammingLanguage/Chapter 2/bitcount.c"
-        "TheCProgrammingLanguage/Chapter 2/invert.c")
+        "TheCProgrammingLanguage/Chapter 2/invert.c"
+        "TheCProgrammingLanguage/Chapter 3/escape.c"
+        "TheCProgrammingLanguage/Chapter 3/itob.c")
