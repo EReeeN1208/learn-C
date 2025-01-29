@@ -2,7 +2,6 @@
 // Created by erenk on 1/24/2025.
 //
 
-#include <math.h>
 #include <stdio.h>
 
 unsigned char invert(unsigned char x, int p, int n);
@@ -15,12 +14,14 @@ int main() {
 
     b = invert(a, 3, 4);
 
-    printf("\n\nresult: %d", b);
+    printf("\n\n result: %d", b);
 
 }
 
 
-//Exercise 2.7
+// Exercise 2.7
+// invert n bits starting from position p in unsigned int (char) x
+// char because 8 bits instead of 32
 unsigned char invert(unsigned char x, int p, int n) {
 
     unsigned char a;
@@ -33,3 +34,6 @@ unsigned char invert(unsigned char x, int p, int n) {
 
     return x;
 }
+
+
+
