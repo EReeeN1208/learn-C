@@ -7,8 +7,8 @@
 
 #include "calc.h"
 
-int sp = 0; /* stack position */
-double stack[STACK_LEN];
+static int sp = 0; /* stack position */
+static double stack[STACK_LEN];
 
 /*
  * Remove the top double value in the stack and return it

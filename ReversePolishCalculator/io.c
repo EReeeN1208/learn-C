@@ -10,8 +10,8 @@
 
 #include "calc.h"
 
-char buff_full = FALSE;
-char buff;
+static char buff_full = FALSE;
+static char buff;
 
 /*
  * Determine whether a string is a
