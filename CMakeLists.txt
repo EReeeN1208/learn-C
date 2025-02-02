@@ -16,4 +16,6 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 2/invert.c"
         "TheCProgrammingLanguage/Chapter 3/escape.c"
         "TheCProgrammingLanguage/Chapter 3/itob.c"
-        "TheCProgrammingLanguage/Chapter 4/strindex.c")
+        "TheCProgrammingLanguage/Chapter 4/strindex.c"
+        "TheCProgrammingLanguage/Chapter 4/rpcalc.c"
+        "TheCProgrammingLanguage/Chapter 4/test.c")
