@@ -2,3 +2,7 @@
 4	36	7589247759977545	CMakeFiles/learn.dir/test.c.obj	fcc7e62cfed97e4a
 1	51	7589247759957538	CMakeFiles/learn.dir/main.c.obj	4db9b01daf01be7b
 52	154	7589247760462320	learn.exe	475b359c880797e1
+15	59	7602135748166590	CMakeFiles/rpcalc.dir/ReversePolishCalculator/stack.c.obj	8df23c3106b41d4c
+13	70	7602135748146590	CMakeFiles/rpcalc.dir/ReversePolishCalculator/io.c.obj	2f2dcd7935927243
+10	71	7602135748116597	CMakeFiles/rpcalc.dir/ReversePolishCalculator/main.c.obj	878842292336a730
+71	321	7602135748726598	rpcalc.exe	a9b1463f940e3d8

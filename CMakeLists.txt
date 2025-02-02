@@ -18,4 +18,13 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 3/itob.c"
         "TheCProgrammingLanguage/Chapter 4/strindex.c"
         "TheCProgrammingLanguage/Chapter 4/rpcalc.c"
-        "TheCProgrammingLanguage/Chapter 4/test.c")
+        "TheCProgrammingLanguage/Chapter 4/test.c"
+        "ReversePolishCalculator/main.c"
+        "ReversePolishCalculator/calc.h"
+        "ReversePolishCalculator/io.c"
+        "ReversePolishCalculator/stack.c")
+
+add_executable(rpcalc "ReversePolishCalculator/main.c"
+        "ReversePolishCalculator/calc.h"
+        "ReversePolishCalculator/io.c"
+        "ReversePolishCalculator/stack.c")

@@ -145,6 +145,24 @@ build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/test.c.obj: C_COMPI
   OBJECT_DIR = CMakeFiles\learn.dir
   OBJECT_FILE_DIR = CMakeFiles\learn.dir\TheCProgrammingLanguage\Chapter_4
 
+build CMakeFiles/learn.dir/ReversePolishCalculator/main.c.obj: C_COMPILER__learn_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/ReversePolishCalculator/main.c || cmake_object_order_depends_target_learn
+  DEP_FILE = CMakeFiles\learn.dir\ReversePolishCalculator\main.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\learn.dir
+  OBJECT_FILE_DIR = CMakeFiles\learn.dir\ReversePolishCalculator
+
+build CMakeFiles/learn.dir/ReversePolishCalculator/io.c.obj: C_COMPILER__learn_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/ReversePolishCalculator/io.c || cmake_object_order_depends_target_learn
+  DEP_FILE = CMakeFiles\learn.dir\ReversePolishCalculator\io.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\learn.dir
+  OBJECT_FILE_DIR = CMakeFiles\learn.dir\ReversePolishCalculator
+
+build CMakeFiles/learn.dir/ReversePolishCalculator/stack.c.obj: C_COMPILER__learn_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/ReversePolishCalculator/stack.c || cmake_object_order_depends_target_learn
+  DEP_FILE = CMakeFiles\learn.dir\ReversePolishCalculator\stack.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\learn.dir
+  OBJECT_FILE_DIR = CMakeFiles\learn.dir\ReversePolishCalculator
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target learn
@@ -153,7 +171,7 @@ build CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/test.c.obj: C_COMPI
 #############################################
 # Link the executable learn.exe
 
-build learn.exe: C_EXECUTABLE_LINKER__learn_Debug CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/main.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/temperature.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/io.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/power.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/longestline.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/determine.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/upper.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/htoi.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/any.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/bitcount.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/invert.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_3/escape.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_3/itob.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/strindex.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/rpcalc.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/test.c.obj
+build learn.exe: C_EXECUTABLE_LINKER__learn_Debug CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/main.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/temperature.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/io.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/power.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_1/longestline.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/determine.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/upper.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/htoi.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/any.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/bitcount.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_2/invert.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_3/escape.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_3/itob.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/strindex.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/rpcalc.c.obj CMakeFiles/learn.dir/TheCProgrammingLanguage/Chapter_4/test.c.obj CMakeFiles/learn.dir/ReversePolishCalculator/main.c.obj CMakeFiles/learn.dir/ReversePolishCalculator/io.c.obj CMakeFiles/learn.dir/ReversePolishCalculator/stack.c.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\learn.dir
@@ -162,6 +180,51 @@ build learn.exe: C_EXECUTABLE_LINKER__learn_Debug CMakeFiles/learn.dir/TheCProgr
   TARGET_FILE = learn.exe
   TARGET_IMPLIB = liblearn.dll.a
   TARGET_PDB = learn.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target rpcalc
+
+
+#############################################
+# Order-only phony target for rpcalc
+
+build cmake_object_order_depends_target_rpcalc: phony || .
+
+build CMakeFiles/rpcalc.dir/ReversePolishCalculator/main.c.obj: C_COMPILER__rpcalc_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/ReversePolishCalculator/main.c || cmake_object_order_depends_target_rpcalc
+  DEP_FILE = CMakeFiles\rpcalc.dir\ReversePolishCalculator\main.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\rpcalc.dir
+  OBJECT_FILE_DIR = CMakeFiles\rpcalc.dir\ReversePolishCalculator
+
+build CMakeFiles/rpcalc.dir/ReversePolishCalculator/io.c.obj: C_COMPILER__rpcalc_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/ReversePolishCalculator/io.c || cmake_object_order_depends_target_rpcalc
+  DEP_FILE = CMakeFiles\rpcalc.dir\ReversePolishCalculator\io.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\rpcalc.dir
+  OBJECT_FILE_DIR = CMakeFiles\rpcalc.dir\ReversePolishCalculator
+
+build CMakeFiles/rpcalc.dir/ReversePolishCalculator/stack.c.obj: C_COMPILER__rpcalc_unscanned_Debug C$:/Users/erenk/CLionProjects/learn/ReversePolishCalculator/stack.c || cmake_object_order_depends_target_rpcalc
+  DEP_FILE = CMakeFiles\rpcalc.dir\ReversePolishCalculator\stack.c.obj.d
+  FLAGS = -g -std=gnu11 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\rpcalc.dir
+  OBJECT_FILE_DIR = CMakeFiles\rpcalc.dir\ReversePolishCalculator
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target rpcalc
+
+
+#############################################
+# Link the executable rpcalc.exe
+
+build rpcalc.exe: C_EXECUTABLE_LINKER__rpcalc_Debug CMakeFiles/rpcalc.dir/ReversePolishCalculator/main.c.obj CMakeFiles/rpcalc.dir/ReversePolishCalculator/io.c.obj CMakeFiles/rpcalc.dir/ReversePolishCalculator/stack.c.obj
+  FLAGS = -g
+  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\rpcalc.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_FILE = rpcalc.exe
+  TARGET_IMPLIB = librpcalc.dll.a
+  TARGET_PDB = rpcalc.exe.dbg
 
 
 #############################################
@@ -191,6 +254,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build learn: phony learn.exe
 
+build rpcalc: phony rpcalc.exe
+
 # =============================================================================
 # Folder targets.
 
@@ -199,7 +264,7 @@ build learn: phony learn.exe
 #############################################
 # Folder: C:/Users/erenk/CLionProjects/learn/cmake-build-debug
 
-build all: phony learn.exe
+build all: phony learn.exe rpcalc.exe
 
 # =============================================================================
 # Built-in targets
