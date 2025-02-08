@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.30)
 project(learn C)
 
-set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD 17)
 
 add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 1/temperature.c"
@@ -22,7 +22,11 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "ReversePolishCalculator/main.c"
         "ReversePolishCalculator/calc.h"
         "ReversePolishCalculator/io.c"
-        "ReversePolishCalculator/stack.c")
+        "ReversePolishCalculator/stack.c"
+        "TheCProgrammingLanguage/Chapter 5/getfloat.c"
+        "TheCProgrammingLanguage/Chapter 5/test.c")
+
+add_executable(test "TheCProgrammingLanguage/Chapter 5/test.c")
 
 add_executable(rpcalc "ReversePolishCalculator/main.c"
         "ReversePolishCalculator/calc.h"
