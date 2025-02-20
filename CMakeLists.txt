@@ -25,7 +25,8 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "ReversePolishCalculator/stack.c"
         "TheCProgrammingLanguage/Chapter 5/getfloat.c"
         "TheCProgrammingLanguage/Chapter 5/test.c"
-        "TheCProgrammingLanguage/Chapter 5/strptr.c")
+        "TheCProgrammingLanguage/Chapter 5/strptr.c"
+        convergence.c)
 
 add_executable(test "TheCProgrammingLanguage/Chapter 5/test.c")
 
