@@ -19,18 +19,20 @@ add_executable(learn "TheCProgrammingLanguage/Chapter 1/main.c"
         "TheCProgrammingLanguage/Chapter 4/strindex.c"
         "TheCProgrammingLanguage/Chapter 4/rpcalc.c"
         "TheCProgrammingLanguage/Chapter 4/test.c"
-        "ReversePolishCalculator/main.c"
+        "ReversePolishCalculator/exec_main.c"
         "ReversePolishCalculator/calc.h"
         "ReversePolishCalculator/io.c"
         "ReversePolishCalculator/stack.c"
         "TheCProgrammingLanguage/Chapter 5/getfloat.c"
         "TheCProgrammingLanguage/Chapter 5/test.c"
         "TheCProgrammingLanguage/Chapter 5/strptr.c"
-        convergence.c)
+        convergence.c
+        "TheCProgrammingLanguage/Chapter 5/temp.c"
+        ReversePolishCalculator/cmd_main.c)
 
 add_executable(test "TheCProgrammingLanguage/Chapter 5/test.c")
 
-add_executable(rpcalc "ReversePolishCalculator/main.c"
+add_executable(rpcalc "ReversePolishCalculator/cmd_main.c"
         "ReversePolishCalculator/calc.h"
         "ReversePolishCalculator/io.c"
         "ReversePolishCalculator/stack.c")

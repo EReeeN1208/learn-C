@@ -1,5 +1,5 @@
-/Users/erenkural/Desktop/Projects/learn-C/cmake-build-debug/CMakeFiles/learn.dir
-/Users/erenkural/Desktop/Projects/learn-C/cmake-build-debug/CMakeFiles/test.dir
-/Users/erenkural/Desktop/Projects/learn-C/cmake-build-debug/CMakeFiles/rpcalc.dir
-/Users/erenkural/Desktop/Projects/learn-C/cmake-build-debug/CMakeFiles/edit_cache.dir
-/Users/erenkural/Desktop/Projects/learn-C/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/learn.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/test.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/rpcalc.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/erenk/CLionProjects/learn/cmake-build-debug/CMakeFiles/rebuild_cache.dir
